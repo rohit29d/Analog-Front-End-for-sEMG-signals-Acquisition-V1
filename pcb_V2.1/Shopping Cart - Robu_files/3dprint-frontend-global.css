@@ -1,0 +1,55 @@
+.p3d-cart-thumbnail {
+	width:100px !important;
+}
+
+.p3d-quote-sent {
+	color: #41701f;
+}
+
+.p3d-order-placed {
+	color: #41701f;
+	font-weight:bold;
+}
+
+.p3d-failed-email {
+	color: #a00;
+}
+
+.woocommerce-orders-table__cell-buy a {
+	text-decoration:underline !important;
+}
+
+#p3d-bulk-uploader_filelist {
+	resize:vertical;
+}
+
+.p3d-circle {
+	border: 4px solid;
+	border-radius: 50%;
+	width: 20px;
+	height: 20px;
+	z-index: 86;
+}
+.p3d-ci-circle, .p3d-ci-text {
+	display: inline-block;
+}
+.p3d-ci-text {
+	height: 20px;
+	vertical-align: middle;
+	vertical-align: bottom;
+	margin-bottom: 8px;
+	margin-right: 10px;
+	margin-left: 2px;
+}
+
+.p3d-ci-wrapper {
+	display:inline-block;
+}
+
+.p3d-price-requests-id-column {
+	width:5%;
+}
+
+.p3d-price-requests-details-column {
+	width:95%;
+}

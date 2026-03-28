@@ -1,0 +1,42 @@
+ 
+ var show = true;
+		
+		function cutBrandCell( spanId ){
+			   // $("div").off("click");
+			let spanCellId = jQuery('#'+spanId).attr('sapn-id');
+			jQuery('#brandselectedDiv'+spanCellId).remove();
+			jQuery('#chk_box_id'+spanCellId).removeAttr("checked");	
+			if( jQuery('.chk_cell_class').length==0 ){ jQuery('#chk_drop_down_option P').show(); }
+			show = true;
+		}
+		
+		 jQuery(document).on('click',function(event){
+			 let myTargetid = event.target.id;
+			 let myTargetNode = event.target.nodeName;
+			 myTargetid = myTargetid.trim();
+			 myTargetNode = myTargetNode.trim();
+			 
+			 console.log();
+				
+				if( myTargetid !='robu-brand-fill-inner-select-box' &&  myTargetNode !='LABEL'  && myTargetNode !='INPUT' ){ 
+					jQuery('#robu-brand-fill-checkBoxes').hide();
+				}else{
+					jQuery('#robu-brand-fill-checkBoxes').show();
+				}
+		  });  
+
+        function robuBrandFillShowCheckboxes() {
+			
+            if (show==true) {
+                jQuery('#robu-brand-fill-checkBoxes').slideDown(100); 
+                show = false;
+			}else { 
+               jQuery('#robu-brand-fill-checkBoxes').slideUp(100); 
+               show = true;
+            }
+        }
+			
+
+		
+		
+	

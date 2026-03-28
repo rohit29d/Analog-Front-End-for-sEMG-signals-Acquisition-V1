@@ -1,0 +1,14 @@
+jQuery(document).ready(function($) {
+    $('form.cart').on('found_variation', function(event, variation) {
+        // Check if the variation ID exists
+        if(variation.variation_id) {
+            $('.rb-variation-id').text(' ' + variation.variation_id);
+        }
+    }).on('reset_data', function() {
+        // Optionally reset the variation ID when no variation is selected
+        $('.rb-variation-id').text(' ');
+    });
+});
+
+
+

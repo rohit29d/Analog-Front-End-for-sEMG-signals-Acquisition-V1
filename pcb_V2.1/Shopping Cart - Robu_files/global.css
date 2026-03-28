@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* fonts */
+  --font-poppins: Poppins;
+
+  /* font sizes */
+  --font-size-base: 1rem;
+  --font-size-xl: 1.25rem;
+  --font-size-5xl: 1.5rem;
+  --font-size-lgi: 1.188rem;
+  --font-size-lg: 1.125rem;
+  --font-size-13xl: 2rem;
+  --font-size-7xl: 1.625rem;
+  --font-size-sm: 0.875rem;
+
+  /* Colors */
+  --color-gray: #06072f;
+  --color-white: #fff;
+  --color-darkslateblue-100: #393185;
+  --color-darkslateblue-200: #393182;
+  --purple-main: #9966ff;
+  --text-secondary: #575757;
+  --color-cornflowerblue: #778ee3;
+  --color-darkgray: #979797;
+  --orange-main: #ff9752;
+
+  /* Gaps */
+  --gap-5xl: 1.5rem;
+  --gap-xs: 0.75rem;
+  --gap-9xl: 1.75rem;
+  --gap-5xs: 0.5rem;
+  --gap-21xl: 2.5rem;
+  --gap-xl: 1.25rem;
+  --gap-11xl: 1.875rem;
+  --gap-base: 1rem;
+  --gap-3xs: 0.625rem;
+  --gap-lgi: 1.187rem;
+
+  /* Paddings */
+  --padding-10xl: 1.812rem;
+  --padding-42xl: 3.812rem;
+  --padding-11xl: 1.875rem;
+  --padding-21xl: 2.5rem;
+  --padding-xl: 1.25rem;
+  --padding-6xl: 1.562rem;
+  --padding-12xs: 0.062rem;
+  --padding-4xl: 1.437rem;
+  --padding-14xl: 2.062rem;
+  --padding-23xl: 2.625rem;
+  --padding-8xl: 1.687rem;
+  --padding-base: 1rem;
+  --padding-3xl: 1.375rem;
+  --padding-11xs: 0.125rem;
+  --padding-lgi: 1.187rem;
+  --padding-36xl: 3.437rem;
+
+  /* Border radiuses */
+  --br-base: 16px;
+  --br-9xs: 4px;
+  --br-7xs: 6px;
+  --br-5xs: 8px;
+  --br-81xl: 100px;
+  --br-206xl-5: 225.5px;
+}

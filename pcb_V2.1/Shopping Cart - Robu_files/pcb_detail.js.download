@@ -1,0 +1,107 @@
+jQuery(document).ready(function(){
+	
+	jQuery('#layer_btnsecond').click(function() {
+		jQuery("#pcbt_btnfirst").prop('disabled', false);
+		jQuery("#pcbt_btnsecond").prop('disabled', false);
+		jQuery("#pcbt_btnthird").prop('disabled', false);
+		jQuery("#pcbt_btnfourth").prop('disabled', false);
+	});
+	
+	jQuery('#layer_btnfourth').click(function() {
+		jQuery("#pcbt_btnfirst").prop('disabled', true);
+		jQuery("#pcbt_btnsecond").prop('disabled', true);
+		jQuery("#pcbt_btnthird").prop('disabled', true);
+		jQuery("#pcbt_btnfourth").prop('disabled', true);
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+   });
+   
+   jQuery('#layer_btnfirst').click(function() {
+		jQuery("#pcbt_btnfirst").prop('disabled', true);
+		jQuery("#pcbt_btnsecond").prop('disabled', true);
+		jQuery("#pcbt_btnthird").prop('disabled', false);
+		jQuery("#pcbt_btnfourth").prop('disabled', false);
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	
+   });
+   
+   jQuery('#layer_btnthird').click(function() {
+		jQuery("#pcbt_btnfirst").prop('disabled', true);
+		jQuery("#pcbt_btnsecond").prop('disabled', true);
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	
+   });
+   
+   jQuery('#del_btnsingle').click(function() {
+		jQuery("#panel_pcb").hide();
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	});
+	
+	jQuery('#del_btnpanelpcb').click(function() {
+		jQuery("#panel_pcb").show();
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	});
+			
+	jQuery('#pcbt_btnfirst').click(function() {
+		jQuery("#del_btnpanelpcb").prop('disabled', true);
+		jQuery("#pcbc_btnred").prop('disabled', true);
+		jQuery("#pcbc_btnyellow").prop('disabled', true);
+		jQuery("#surf_btnhasl").prop('disabled', true);
+		jQuery("#surf_btnlead").prop('disabled', true);
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	});
+   
+   jQuery('#pcbt_btnsecond,#pcbt_btnthird,#pcbt_btnfourth,#pcbt_btnfifth').click(function() {
+		jQuery("#del_btnpanelpcb").prop('disabled', false);
+		jQuery("#pcbc_btnred").prop('disabled', false);
+		jQuery("#pcbc_btnyellow").prop('disabled', false);
+		jQuery("#surf_btnhasl").prop('disabled', false);
+		jQuery("#surf_btnlead").prop('disabled', false);
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	});
+	
+	jQuery('#pcbt_btnsix,#pcbt_btnseven').click(function() {
+		jQuery("#del_btnpanelpcb").prop('disabled', false);
+		jQuery("#pcbc_btnred").prop('disabled', false);
+		jQuery("#pcbc_btnyellow").prop('disabled', false);
+		jQuery("#surf_btnhasl").prop('disabled', false);
+		jQuery("#surf_btnlead").prop('disabled', false);
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	});
+				
+	jQuery('#pcbc_btnred,#pcbc_btnyellow').click(function() {
+		jQuery("#pcbt_btnfirst").prop('disabled', true);
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	});	
+
+	jQuery('#pcbc_btnblue').click(function() {
+		jQuery("#pcbt_btnfirst").prop('disabled', false);
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	});
+	
+	jQuery('#gold_btnno,#gold_btnyes,#surf_btnhasl,#surf_btnlead,#surf_btnenig,#pcb_qty,#pcbc_btngreen,#pcbc_btnred,#pcbc_btnyellow,#pcbc_btnblue,#pcbc_btnwhite,#pcbc_btnblack,#out_btnfirst,#out_btnsecond,#diff_design').click(function() {
+		jQuery("#cost_label").hide();
+		jQuery("#product_cost").hide();
+		jQuery("#add_to_cart").hide();
+	});	
+	
+});

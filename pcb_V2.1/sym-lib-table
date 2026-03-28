@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Slider_smd_Switch")(type "KiCad")(uri "${KIPRJMOD}/JS102011JCQN/JS102011JCQN.kicad_sym")(options "")(descr ""))
+  (lib (name "LM324_SMD")(type "KiCad")(uri "${KIPRJMOD}/LM324NSRE4/LM324NSRE4.kicad_sym")(options "")(descr ""))
+)

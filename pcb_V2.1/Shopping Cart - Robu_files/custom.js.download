@@ -1,0 +1,11 @@
+jQuery(document).ready(function($) {
+    // Check if it's a variable product
+    if($('form.variations_form').length) {
+        var defaultVariationID = $('.default-variation-id');
+        // Check if the default variation ID and availability elements exist
+        if(defaultVariationID.length && $('.availability').length){
+            // Move the default variation ID above the first availability element
+            defaultVariationID.insertBefore($('.availability').first());
+        }
+    }
+});

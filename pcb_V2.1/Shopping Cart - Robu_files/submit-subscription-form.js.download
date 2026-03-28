@@ -1,0 +1,54 @@
+jQuery(document).ready(function($) {
+    
+    $("#subscribe_button").click(function() {
+        let firstName = $("#first_name").val();
+        let lastName  = $("#last_name").val(); // Ensure you have an input for the last name in your form.
+        let email     = $("#customer_email").val();
+        let ajaxurl   = $("#ajax_url_val").val();
+
+        // Simple email validation on the client-side
+        let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+            swal({
+                title: "Invalid Email",
+                text: "Please enter a valid email address",
+                icon: "error",
+                button: "Close",
+            });
+            return; // Do not submit form data if email is invalid
+        }
+
+        // Proceed with the AJAX call if email passes client-side validation
+        $.ajax({
+            type: "POST",
+            url: ajaxurl,
+            data: {
+                'action': 'register_user_for_newletter',
+                'firstName': firstName,
+                'lastName': lastName,
+                'customer_email': email,
+                'nonce_value': $("#newsletter-nonce-value").val(),
+                'subscription_source': $("#subscription_source").val()
+            },
+            success: function(response) {
+                try {
+                    var data = JSON.parse(response);
+                    if(data.status === "success") {
+                        swal("Success!", data.action, "success").then(function() {
+                            $("#robu_subscription_form")[0].reset();
+                        });
+                    } else {
+                        swal("Oops...", data.action, "error");
+                    }
+                } catch(e) {
+                    console.error('Error parsing the response:', response);
+                    swal("Error", "There was an error processing your request.", "error");
+                }
+            },
+            error: function(jqXHR, textStatus, errorThrown) {
+                console.error('AJAX error:', textStatus, errorThrown);
+                swal("Error", "There was an error with the subscription request. Please try again.", "error");
+            }
+        });
+    });
+});

@@ -1,0 +1,50 @@
+jQuery(document).ready(function($) {
+    // Function to parse URL query parameters
+    function getUrlParams() {
+        var params = {};
+        window.location.search.replace(/[?&]+([^=&]+)=([^&]*)/gi, function(str, key, value) {
+            params[key] = value;
+        });
+        return params;
+    }
+
+    // Function to set the variation form based on URL parameters
+    function setVariationFromUrl() {
+        var params = getUrlParams();
+        var form = $('form.variations_form');
+        var formVariations = form.data('product_variations');
+
+        // Early exit if no variations are present in the URL
+        if (!$.isEmptyObject(params) && params.variation_id) {
+            $.each(params, function(param, value) {
+                if (param.startsWith('attribute_')) {
+                    var decodedValue = decodeURIComponent(value);
+                    $('select[name="' + param + '"]').val(decodedValue).trigger('change');
+                }
+            });
+
+            // Optionally, after setting all select values, manually trigger variation selection
+            setTimeout(function() {
+                form.trigger('check_variations');
+                form.trigger('woocommerce_variation_select_change');
+            }, 100);
+        } else {
+            // Logic for setting default variation can be implemented here if needed
+        }
+    }
+
+    // Execute function after page is fully loaded to ensure all form elements are present
+    $(window).on('load', function() {
+        setVariationFromUrl();
+    });
+
+    // Update the URL when a variation is selected
+    $('form.variations_form').on('found_variation', function(event, variation) {
+        var url = new URL(window.location);
+        url.searchParams.set('variation_id', variation.variation_id);
+        $.each(variation.attributes, function(key, value) {
+            url.searchParams.set(key, value);
+        });
+        window.history.replaceState(null, null, url);
+    });
+});

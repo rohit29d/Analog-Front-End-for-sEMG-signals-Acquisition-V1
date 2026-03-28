@@ -1,0 +1,10 @@
+jQuery(document).ready(function($) {
+    if (customParams.recaptchaFailed) {
+        alert("Please complete the reCAPTCHA to proceed.");
+        if (history.pushState) {
+            var newurl = window.location.protocol + "//" + window.location.host + window.location.pathname;
+            window.history.pushState({path:newurl}, '', newurl);
+        }
+    }
+    $('#menu-item-1329602').find('a').removeAttr("title");
+});
