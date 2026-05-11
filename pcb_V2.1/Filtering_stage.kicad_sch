@@ -5034,7 +5034,7 @@
 			(uuid "01116b64-efe0-4d1d-a234-fb8231e2ceff")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/762cd6e3-ebe2-40ad-ad8f-c8b8592b320b"
 					(reference "#PWR02")
 					(unit 1)

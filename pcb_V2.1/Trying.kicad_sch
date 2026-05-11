@@ -3031,26 +3031,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 45.72) (xy 43.18 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ac0eae0-c499-4f51-bed8-49763979a6fc")
-	)
-	(wire
-		(pts
-			(xy 43.18 38.1) (xy 44.45 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b17013b-0411-4323-aa7f-2f7f1bea5cc3")
-	)
-	(wire
-		(pts
 			(xy 158.75 106.68) (xy 158.75 111.76)
 		)
 		(stroke
@@ -3098,6 +3078,16 @@
 			(type default)
 		)
 		(uuid "55a19d15-0baa-4559-9215-a32da374a5ec")
+	)
+	(wire
+		(pts
+			(xy 41.91 33.02) (xy 41.91 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56641dc2-e2e5-43b4-a1ca-8627fe92ec95")
 	)
 	(wire
 		(pts
@@ -3311,13 +3301,13 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 33.02) (xy 44.45 33.02)
+			(xy 29.21 33.02) (xy 41.91 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98eb1b62-dba4-4501-bb8f-b4b740755352")
+		(uuid "96caf584-a4b4-40c3-be1f-85cf341b3380")
 	)
 	(wire
 		(pts
@@ -3381,6 +3371,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 38.1) (xy 44.45 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba00cf55-944d-4a30-b51c-eca9b63913ca")
+	)
+	(wire
+		(pts
 			(xy 158.75 119.38) (xy 151.13 119.38)
 		)
 		(stroke
@@ -3438,6 +3438,16 @@
 			(type default)
 		)
 		(uuid "cfb9d7b7-f82b-443a-a7d8-2908dd0ace27")
+	)
+	(wire
+		(pts
+			(xy 43.18 45.72) (xy 43.18 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd69012-8a63-4926-8b14-732649be9a98")
 	)
 	(wire
 		(pts
@@ -3518,6 +3528,16 @@
 			(type default)
 		)
 		(uuid "e8d47415-0f5b-4b3c-88ad-1258d93b1e26")
+	)
+	(wire
+		(pts
+			(xy 43.18 33.02) (xy 44.45 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edaa5c31-b2ee-4412-97dc-4f37c8b89af9")
 	)
 	(wire
 		(pts
@@ -3979,7 +3999,7 @@
 			(uuid "f000b92c-5bbc-468f-9b2b-3249a0328c9c")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "J1")
 					(unit 1)
@@ -4347,7 +4367,7 @@
 			(uuid "6faf9574-03a9-4ae7-a284-22d211e0a75f")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "U6")
 					(unit 2)
@@ -4455,7 +4475,7 @@
 			(uuid "2fc05e96-4736-481b-a36d-031fc7277fdb")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "S1")
 					(unit 1)
@@ -4589,7 +4609,7 @@
 			(uuid "45182cef-b578-4464-bcb0-ad7eaa2c7cba")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "JP1")
 					(unit 1)
@@ -5168,7 +5188,7 @@
 			(uuid "6faf9574-03a9-4ae7-a284-22d211e0a760")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "U6")
 					(unit 1)
@@ -5184,7 +5204,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7484cddb-13a4-4d7f-98cb-fd6aba18d50f")
 		(property "Reference" "#PWR06"
 			(at 40.64 43.18 0)
@@ -5196,7 +5215,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 43.1799 90)
+			(at 48.26 40.64 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5467,7 +5486,7 @@
 			(uuid "6faf9574-03a9-4ae7-a284-22d211e0a761")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "U6")
 					(unit 3)
@@ -5877,7 +5896,7 @@
 			(uuid "27700de7-9ca1-4bbb-8c16-f413618de1ca")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "J2")
 					(unit 1)
@@ -6417,7 +6436,7 @@
 			(uuid "6faf9574-03a9-4ae7-a284-22d211e0a762")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "U6")
 					(unit 4)
@@ -6552,7 +6571,7 @@
 			(uuid "106f3ed2-b114-4d51-8a11-2c0eb0c1e456")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "C12")
 					(unit 1)
@@ -6752,7 +6771,7 @@
 			(uuid "d3fb4f65-bf88-46b4-b542-ff5999903551")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "#PWR04")
 					(unit 1)
@@ -6818,7 +6837,7 @@
 			(uuid "0cdba52b-9214-4c45-bfc4-f1020651be8f")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "#PWR03")
 					(unit 1)
@@ -7171,7 +7190,7 @@
 			(uuid "6a17ca11-514c-4de7-b76d-dcc3e9c63487")
 		)
 		(instances
-			(project ""
+			(project "Trying"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419"
 					(reference "J3")
 					(unit 1)
