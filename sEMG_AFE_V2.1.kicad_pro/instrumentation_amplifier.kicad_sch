@@ -1727,7 +1727,7 @@
 			(uuid "0f18898e-6adb-4c70-90ed-7eee00d7bec7")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "U6")
 					(unit 2)
@@ -1952,7 +1952,7 @@
 			(uuid "0f18898e-6adb-4c70-90ed-7eee00d7bec9")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "U6")
 					(unit 1)
@@ -2021,7 +2021,7 @@
 			(uuid "e8b3d185-8a1a-4fb8-8b6c-22b276941397")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "R4")
 					(unit 1)
@@ -2246,7 +2246,7 @@
 			(uuid "0f18898e-6adb-4c70-90ed-7eee00d7beca")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "U6")
 					(unit 3)
@@ -2315,7 +2315,7 @@
 			(uuid "daa1cc0c-5109-4f32-823c-7b1c6ee0205a")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "R6")
 					(unit 1)
@@ -2384,7 +2384,7 @@
 			(uuid "8672d6e2-aa12-4eba-9b9b-31c2642a1d8b")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "R7")
 					(unit 1)
@@ -2519,7 +2519,7 @@
 			(uuid "41a7e559-6f75-4571-afa3-69c9ead01f9d")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "R5")
 					(unit 1)
@@ -2588,7 +2588,7 @@
 			(uuid "d362ed5b-8eb4-4680-bdf2-21a87ec2ca27")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "R2")
 					(unit 1)
@@ -2657,7 +2657,7 @@
 			(uuid "7b57291e-54eb-4258-b5cb-75c83c6ea49c")
 		)
 		(instances
-			(project "Trying"
+			(project "sEMG_AFE_V2.1.kicad_pro"
 				(path "/06edfdb6-a712-4def-9720-a7d4b007f419/27732b98-e366-4cf3-bd1f-4eb4953b4141"
 					(reference "R1")
 					(unit 1)
